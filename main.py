@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Write the cat's one-line resignation letter to entry.txt.
 
+The line is validated (one line, word and character caps from the
+bounty brief) before anything is written, so a bad edit fails loudly
+instead of producing an entry the gate would reject.
+
 Usage: python3 main.py [output_dir]
 Writes entry.txt into output_dir (default: /output), creating it if needed.
 The entry is validated as a single line of at most 25 words and
